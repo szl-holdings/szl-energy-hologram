@@ -1,87 +1,95 @@
 {
- "source": "SZLHOLDINGS/szl-energy-hologram",
- "schema": "space-lock/v1",
- "revision": "8a52565234c7cfd909973d73b46a55aace10b529",
- "files": {
-  "Dockerfile": {
-   "bytes": 222,
-   "sha256": "b21982a2470781913fbaf99b191b41b48f5a60ca29dcfc6dc628535520b0f04f"
-  },
-  "README.md": {
-   "bytes": 2912,
-   "sha256": "89a7da3410e7d359eb7b875318067a8baa56b340151f854a6522febaebfa0478"
-  },
-  "app.py": {
-   "bytes": 229,
-   "sha256": "304ca3490bc98330a438644e202427b398ae06b85179a5737f9585e51f3a2881"
-  },
-  "assets/holo_stats_3d.svg": {
-   "bytes": 6088,
-   "sha256": "8ee78252f802900137e7620480e1ddf74bdebcc8ed5ee8b372b2f2f3aa85f689"
-  },
-  "assets/szl-card/mesh-receipts.svg": {
-   "bytes": 6007,
-   "sha256": "e2ec8f99d35ccdaa3a2a7d2efc1551f186e53012ff84b56dbc994b36fef659db"
-  },
-  "assets/szl-card/org-context.svg": {
-   "bytes": 1744,
-   "sha256": "cd7090a350bed6168133489b1f97e4968c0320d8961fec08e7d9950bfd6ea23f"
-  },
-  "holo/banner.svg": {
-   "bytes": 2010,
-   "sha256": "364f1ef67e05e35cf31276b257bcc6d4675d7151f0658c482418ea66ef894d35"
-  },
-  "holo/chain.svg": {
-   "bytes": 2257,
-   "sha256": "6583057e47bd6cf260ecd68887e95dac3d53c0a6c3722a65443abe3dca43ddf6"
-  },
-  "holo/holo-manifest-v1-1.json": {
-   "bytes": 531,
-   "sha256": "b42783b4831e462b13e4308d109be0c6a566968782d2c8cde7221c569b0ef0a6"
-  },
-  "holo/holo-manifest-v1-1.json.sig": {
-   "bytes": 294,
-   "sha256": "63a746eb0900d89f0fb3ab3a0e3f1f287edff098e7d07a9462bbef12016380df"
-  },
-  "holo/metrics.svg": {
-   "bytes": 3973,
-   "sha256": "e9c9d71a75475657d6b212e3d5927dace7a48c72832067655f75acdcd5a9f79f"
-  },
-  "holo/receipt-chain-3d-v1-1.svg": {
-   "bytes": 2068,
-   "sha256": "f987f879f0cad2ae7058d58b79a326cd74d2515f5756841da88746a9f0d9ea3f"
-  },
-  "index.html": {
-   "bytes": 11330,
-   "sha256": "7501015fef104c4f532564e3e0134b4c1a48965b5dbe18326107e0a085b7aab4"
-  },
-  "static/index.html": {
-   "bytes": 11108,
-   "sha256": "4c5daa0bf9fa586c593c47aac1c942cbdfa5eabb1a0fc51f5ae86df43a7ba40d"
-  },
-  "static/receipt-feed.public.json": {
-   "bytes": 25565,
-   "sha256": "04f1b2594219bf28203f4ea3b15e30a93bdfd4199bb6f36b49fc25ca5d1893ed"
-  },
-  "static/space_node_map.json": {
-   "bytes": 15756,
-   "sha256": "0e8652867fd52483820b6eac956f437ab855bb702b3c2bad6f08b911503e310c"
-  },
-  "static/szl_receipt_feed_client.js": {
-   "bytes": 9261,
-   "sha256": "3f20120fa99b80aadf2758193dc8ff87cea8b72a7dda64c294f565859ac50042"
-  },
-  "style.css": {
-   "bytes": 388,
-   "sha256": "789bfd541c9f06658ac410d968e9c39fa8c63a48a08643b36071b984c699a9f4"
-  },
-  "szl-holo-v2.css": {
-   "bytes": 34470,
-   "sha256": "742352cb9e4cd3c4cb2eb4c5d29d27fd2794dcff9e99d53f05e9533e90934d2b"
-  },
-  "szl-holo-v2.js": {
-   "bytes": 25997,
-   "sha256": "942861f95b18e3cf5c1f738d8cc700d94abe5427f9b18d0c1a7a8061de3a31b8"
+  "source": "SZLHOLDINGS/szl-energy-hologram",
+  "schema": "space-lock/v1",
+  "revision": "8a52565234c7cfd909973d73b46a55aace10b529",
+  "files": {
+    "Dockerfile": {
+      "bytes": 222,
+      "sha256": "b21982a2470781913fbaf99b191b41b48f5a60ca29dcfc6dc628535520b0f04f"
+    },
+    "README.md": {
+      "bytes": 2912,
+      "sha256": "89a7da3410e7d359eb7b875318067a8baa56b340151f854a6522febaebfa0478"
+    },
+    "app.py": {
+      "bytes": 229,
+      "sha256": "304ca3490bc98330a438644e202427b398ae06b85179a5737f9585e51f3a2881"
+    },
+    "assets/holo_stats_3d.svg": {
+      "bytes": 6088,
+      "sha256": "8ee78252f802900137e7620480e1ddf74bdebcc8ed5ee8b372b2f2f3aa85f689"
+    },
+    "assets/szl-card/mesh-receipts.svg": {
+      "bytes": 6007,
+      "sha256": "e2ec8f99d35ccdaa3a2a7d2efc1551f186e53012ff84b56dbc994b36fef659db"
+    },
+    "assets/szl-card/org-context.svg": {
+      "bytes": 1744,
+      "sha256": "cd7090a350bed6168133489b1f97e4968c0320d8961fec08e7d9950bfd6ea23f"
+    },
+    "holo/banner.svg": {
+      "bytes": 2010,
+      "sha256": "364f1ef67e05e35cf31276b257bcc6d4675d7151f0658c482418ea66ef894d35"
+    },
+    "holo/chain.svg": {
+      "bytes": 2257,
+      "sha256": "6583057e47bd6cf260ecd68887e95dac3d53c0a6c3722a65443abe3dca43ddf6"
+    },
+    "holo/holo-manifest-v1-1.json": {
+      "bytes": 531,
+      "sha256": "b42783b4831e462b13e4308d109be0c6a566968782d2c8cde7221c569b0ef0a6"
+    },
+    "holo/holo-manifest-v1-1.json.sig": {
+      "bytes": 294,
+      "sha256": "63a746eb0900d89f0fb3ab3a0e3f1f287edff098e7d07a9462bbef12016380df"
+    },
+    "holo/metrics.svg": {
+      "bytes": 3973,
+      "sha256": "e9c9d71a75475657d6b212e3d5927dace7a48c72832067655f75acdcd5a9f79f"
+    },
+    "holo/receipt-chain-3d-v1-1.svg": {
+      "bytes": 2068,
+      "sha256": "f987f879f0cad2ae7058d58b79a326cd74d2515f5756841da88746a9f0d9ea3f"
+    },
+    "index.html": {
+      "bytes": 11330,
+      "sha256": "7501015fef104c4f532564e3e0134b4c1a48965b5dbe18326107e0a085b7aab4"
+    },
+    "static/index.html": {
+      "bytes": 11108,
+      "sha256": "4c5daa0bf9fa586c593c47aac1c942cbdfa5eabb1a0fc51f5ae86df43a7ba40d"
+    },
+    "static/receipt-feed.public.json": {
+      "bytes": 25565,
+      "sha256": "04f1b2594219bf28203f4ea3b15e30a93bdfd4199bb6f36b49fc25ca5d1893ed"
+    },
+    "static/space_node_map.json": {
+      "bytes": 15756,
+      "sha256": "0e8652867fd52483820b6eac956f437ab855bb702b3c2bad6f08b911503e310c"
+    },
+    "static/szl_receipt_feed_client.js": {
+      "bytes": 9261,
+      "sha256": "3f20120fa99b80aadf2758193dc8ff87cea8b72a7dda64c294f565859ac50042"
+    },
+    "style.css": {
+      "bytes": 388,
+      "sha256": "789bfd541c9f06658ac410d968e9c39fa8c63a48a08643b36071b984c699a9f4"
+    },
+    "szl-holo-v2.css": {
+      "bytes": 34470,
+      "sha256": "742352cb9e4cd3c4cb2eb4c5d29d27fd2794dcff9e99d53f05e9533e90934d2b"
+    },
+    "szl-holo-v2.js": {
+      "bytes": 25997,
+      "sha256": "942861f95b18e3cf5c1f738d8cc700d94abe5427f9b18d0c1a7a8061de3a31b8"
+    },
+    "static/szl-holo-v2.css": {
+      "bytes": 34470,
+      "sha256": "742352cb9e4cd3c4cb2eb4c5d29d27fd2794dcff9e99d53f05e9533e90934d2b"
+    },
+    "static/szl-holo-v2.js": {
+      "bytes": 25997,
+      "sha256": "942861f95b18e3cf5c1f738d8cc700d94abe5427f9b18d0c1a7a8061de3a31b8"
+    }
   }
- }
 }
