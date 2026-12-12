@@ -56,8 +56,8 @@
    "sha256": "7501015fef104c4f532564e3e0134b4c1a48965b5dbe18326107e0a085b7aab4"
   },
   "static/index.html": {
-   "bytes": 11108,
-   "sha256": "4c5daa0bf9fa586c593c47aac1c942cbdfa5eabb1a0fc51f5ae86df43a7ba40d"
+   "bytes": 11330,
+   "sha256": "7501015fef104c4f532564e3e0134b4c1a48965b5dbe18326107e0a085b7aab4"
   },
   "static/receipt-feed.public.json": {
    "bytes": 25565,
@@ -80,6 +80,14 @@
    "sha256": "742352cb9e4cd3c4cb2eb4c5d29d27fd2794dcff9e99d53f05e9533e90934d2b"
   },
   "szl-holo-v2.js": {
+   "bytes": 25997,
+   "sha256": "942861f95b18e3cf5c1f738d8cc700d94abe5427f9b18d0c1a7a8061de3a31b8"
+  },
+  "static/szl-holo-v2.css": {
+   "bytes": 34470,
+   "sha256": "742352cb9e4cd3c4cb2eb4c5d29d27fd2794dcff9e99d53f05e9533e90934d2b"
+  },
+  "static/szl-holo-v2.js": {
    "bytes": 25997,
    "sha256": "942861f95b18e3cf5c1f738d8cc700d94abe5427f9b18d0c1a7a8061de3a31b8"
   }
