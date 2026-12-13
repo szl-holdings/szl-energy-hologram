@@ -18,6 +18,10 @@ license: apache-2.0
 
 # SZL Energy Hologram — Measured Joules, Hash-Chained
 <!-- HOLO3D:v1 -->
+## Scope and data boundary
+
+The repository is an energy accounting surface over real measurement data. The excerpt does not state whether it is non-clinical or whether patient data or PHI are accepted; these properties are UNKNOWN.
+
 ## SZL Holo-Stats 3D
 
 ![SZL Holo-Stats 3D](assets/holo_stats_3d.svg)
