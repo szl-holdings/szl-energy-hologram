@@ -1,15 +1,15 @@
 {
  "source": "SZLHOLDINGS/szl-energy-hologram",
  "schema": "space-lock/v1",
- "revision": "8a52565234c7cfd909973d73b46a55aace10b529",
+ "revision": "18def18dd1e49d6af671f9ff3321cd21f3e56bc0",
  "files": {
   "Dockerfile": {
    "bytes": 222,
    "sha256": "b21982a2470781913fbaf99b191b41b48f5a60ca29dcfc6dc628535520b0f04f"
   },
   "README.md": {
-   "bytes": 2912,
-   "sha256": "89a7da3410e7d359eb7b875318067a8baa56b340151f854a6522febaebfa0478"
+   "bytes": 3146,
+   "sha256": "fb91206cc12128578311741e9cd89af452e4ab0cc339fe0561e796b04cb71830"
   },
   "app.py": {
    "bytes": 229,
@@ -80,14 +80,6 @@
    "sha256": "742352cb9e4cd3c4cb2eb4c5d29d27fd2794dcff9e99d53f05e9533e90934d2b"
   },
   "szl-holo-v2.js": {
-   "bytes": 25997,
-   "sha256": "942861f95b18e3cf5c1f738d8cc700d94abe5427f9b18d0c1a7a8061de3a31b8"
-  },
-  "static/szl-holo-v2.css": {
-   "bytes": 34470,
-   "sha256": "742352cb9e4cd3c4cb2eb4c5d29d27fd2794dcff9e99d53f05e9533e90934d2b"
-  },
-  "static/szl-holo-v2.js": {
    "bytes": 25997,
    "sha256": "942861f95b18e3cf5c1f738d8cc700d94abe5427f9b18d0c1a7a8061de3a31b8"
   }
