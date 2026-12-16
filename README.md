@@ -60,7 +60,8 @@ Measured joules, hash-chained: the estate's energy accounting surface over real 
 
 A receipt-bearing dataset of the [SZL Holdings](https://huggingface.co/SZLHOLDINGS) estate: every artifact family carries its dated audit and source links.
 
-- **Repo:** [SZLHOLDINGS/szl-energy-hologram](https://huggingface.co/SZLHOLDINGS/szl-energy-hologram)
+- **Space:** [SZLHOLDINGS/szl-energy-hologram](https://huggingface.co/spaces/SZLHOLDINGS/szl-energy-hologram)
+- **Source (GitHub, source of truth):** [szl-holdings/szl-energy-hologram](https://github.com/szl-holdings/szl-energy-hologram)
 - **Canonical source:** https://github.com/szl-holdings (org)
 
 <p><img src="assets/szl-card/mesh-receipts.svg" alt="Receipt families" width="720" /></p>
