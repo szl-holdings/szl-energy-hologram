@@ -26,3 +26,7 @@ p {
 .card p:last-child {
 	margin-bottom: 0;
 }
+
+/* Wide evidence tables stay inside the card: the page must never scroll
+   sideways; the table scrolls within its own box instead. */
+#benchtable{display:block;overflow-x:auto;max-width:100%}
