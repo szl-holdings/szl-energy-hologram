@@ -986,3 +986,7 @@ html[data-szl-holo="v2"] .szl-contextual-scroll {
 @media (prefers-reduced-motion: reduce) {
   .szl-holo-skip { animation: none !important; transition: none !important; }
 }
+
+/* Wide evidence tables stay inside the card: the page must never scroll
+   sideways; the table scrolls within its own box instead. */
+#benchtable{display:block;overflow-x:auto;max-width:100%}
